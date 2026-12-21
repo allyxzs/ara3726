@@ -1,0 +1,33 @@
+{
+ "n": 3726,
+ "name": "Moon Phases Date Offset Calculator",
+ "function": "adds days across lunar cycles from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#a78bfa",
+ "layout": "bench",
+ "port": 37260,
+ "defaults": [
+  15.0,
+  180.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  195.0,
+  0.0,
+  4320.0,
+  25.71
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#a78bfa\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#a78bfa\"/></svg>"
+}
